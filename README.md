@@ -13,8 +13,8 @@ It uses **LangChain**, Google’s Generative AI embeddings, and FAISS vector sea
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/<your-username>/<your-repo>.git
-   cd <your-repo>
+   git clone https://github.com/Siddhant-Debta/PDF-QA-Chatbot.git
+   cd PDF-QA-Chatbot
    ```
 
 2. **Create and activate a virtual environment (optional but recommended)**
