@@ -1,4 +1,4 @@
-# ChatApp – PDF Question Answering
+# PDF QA Chatbot
 
 This Streamlit web app lets you upload PDF documents and ask questions about their content.  
 It uses **LangChain**, Google’s Generative AI embeddings, and FAISS vector search to provide contextual answers.
@@ -28,12 +28,6 @@ It uses **LangChain**, Google’s Generative AI embeddings, and FAISS vector sea
    ```bash
    pip install -r requirements.txt
    ```
-
-4. **Set your Google API key**
-   - Create a `.env` file in the project root:
-     ```
-     GOOGLE_API_KEY=your_google_api_key_here
-     ```
 
 ## Run the App
 ```bash
